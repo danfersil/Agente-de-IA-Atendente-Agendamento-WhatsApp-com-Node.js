@@ -4,7 +4,7 @@ const { MessageMedia } = require('whatsapp-web.js'); // Importa a classe Message
 const fs = require('fs'); // Importa o módulo para lidar com arquivos (File System)
 const path = require('path'); // Importa o módulo para lidar com caminhos de arquivos
 
-console.log('Iniciando o bot...');
+console.log('Iniciando o bot, aguarde o carregamento dos módulos...');
 
 // Escuta por mensagens recebidas
 client.on('message', async msg => {

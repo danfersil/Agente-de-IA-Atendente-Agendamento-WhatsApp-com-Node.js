@@ -13,6 +13,6 @@
     "lowdb": "^7.0.1",
     "moment-timezone": "^0.5.45",
     "qrcode-terminal": "^0.12.0",
-    "whatsapp-web.js": "^1.23.0"
+    "whatsapp-web.js": "latest"
   }
 }
